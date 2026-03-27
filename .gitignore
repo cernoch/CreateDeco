@@ -1,21 +1,36 @@
-build/
-*.ipr
-run/
-*.iws
-out/
-*.iml
-.gradle/
-output/
+# Eclipse
 bin/
-libs/
-generated/
-
+*.launch
+.settings/
+.metadata/
 .classpath
 .project
+
+# IDEA
+out/
+*.ipr
+*.iws
+*.iml
 .idea/
+
+# Gradle
+build/
+.gradle/
+
+# VS Code
+.vscode/
+
+# Minecraft mod run dirs
+run/
+runs/
+run-data/
+
+# Other
+eclipse/
+output/
 classes/
-.metadata
-.vscode
-.settings
-*.launch
-/common/src/generated/resources/.cache
+libs/
+repo/
+
+# Generated resources (per-version)
+versions/**/src/generated/*
